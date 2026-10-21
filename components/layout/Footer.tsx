@@ -78,7 +78,7 @@ export function Footer() {
                 Platform
               </h4>
               <Link
-                href={ROUTES.dashboard}
+                href={ROUTES.login}
                 className="inline-flex items-center gap-1.5 text-xs font-medium text-[#22C55E] hover:text-[#16A34A] transition-colors"
               >
                 <span>Recycle Studio</span>

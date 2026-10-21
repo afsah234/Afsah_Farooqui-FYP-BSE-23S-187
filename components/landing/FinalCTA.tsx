@@ -70,7 +70,7 @@ export function FinalCTA() {
           </Link>
 
           <Link
-            href={ROUTES.dashboard}
+            href={ROUTES.login}
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-sm font-semibold text-[#111111] bg-[#22C55E] hover:bg-[#16A34A] transition-all duration-200 transform hover:scale-[1.02] active:scale-[0.98] shadow-xl shadow-[#22C55E]/20"
           >
             <span>Recycle Studio</span>

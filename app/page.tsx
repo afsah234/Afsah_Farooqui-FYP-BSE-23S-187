@@ -7,6 +7,7 @@ import { Features } from "@/components/landing/Features";
 import { Impact } from "@/components/landing/Impact";
 import { FinalCTA } from "@/components/landing/FinalCTA";
 import { Footer } from "@/components/layout/Footer";
+import { Chatbot } from "@/components/chat/Chatbot";
 
 export default function HomePage() {
   return (
@@ -24,6 +25,9 @@ export default function HomePage() {
         <Impact />
         <FinalCTA />
       </main>
+
+      {/* Interactive Floating Project Chatbot */}
+      <Chatbot />
 
       {/* Footer */}
       <Footer />

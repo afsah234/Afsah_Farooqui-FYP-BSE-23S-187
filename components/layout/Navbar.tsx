@@ -73,7 +73,7 @@ export function Navbar() {
           {/* CTA & Mobile Menu Toggle */}
           <div className="flex items-center gap-3">
             <Link
-              href={ROUTES.dashboard}
+              href={ROUTES.login}
               className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold text-[#111111] bg-[#22C55E] hover:bg-[#16A34A] transition-all duration-200 transform hover:scale-[1.02] active:scale-[0.98] shadow-md shadow-[#22C55E]/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[#111111] focus-visible:ring-[#52ea89]"
             >
               <span>Recycle Studio</span>
@@ -116,7 +116,7 @@ export function Navbar() {
               ))}
               <div className="pt-2 border-t border-[#262626]">
                 <Link
-                  href={ROUTES.dashboard}
+                  href={ROUTES.login}
                   onClick={() => setMobileMenuOpen(false)}
                   className="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-sm font-semibold text-[#111111] bg-[#22C55E] hover:bg-[#16A34A] transition-all"
                 >
